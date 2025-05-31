@@ -1,0 +1,254 @@
+.buscar-bg {
+  min-height: 100vh;
+  background: #d6dbe7;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header superior con logo y título */
+.buscar-header {
+  background: #1761a0;
+  display: flex;
+  align-items: center;
+  height: 100px;
+  width: 100vw;
+  margin: 0;
+  border-bottom: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+/* Logo institucional */
+.buscar-logo {
+  height: 18vw;           
+  max-height: 150px;      
+  min-height: 70px;       
+  width: auto;
+  margin-left: 20px;
+  margin-right: 18px;
+  margin-top: 2vw;        
+  max-width: 150px;
+}
+
+/* Título principal */
+.buscar-title {
+  color: white;
+  margin: 0;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 3rem;
+  text-align: left;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+/* Subtítulo institucional fijo */
+.buscar-subtitle {
+  background: #bfa11c;
+  color: white;
+  font-size: 1.5rem;
+  padding: 6px 0 6px 20px;
+  text-align: left;
+  width: 100vw;
+  border-radius: 0;
+  position: fixed;
+  top: 100px;
+  left: 0;
+  z-index: 9;
+}
+
+/* Texto del subtítulo */
+.texto-subtitle {
+  margin: 0;
+  font-weight: 400;
+  font-style: italic;
+  margin-left: 135px;
+}
+
+/* Menú superior de navegación */
+.buscar-menu {
+  background: #1761a0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 60px;
+  border-bottom: 4px solid #bfa11c;
+  margin-top: 140px;
+  font-family: inherit;
+}
+
+/* Opciones del menú de navegación */
+.buscar-menu-opcion {
+  color: #fff;
+  flex: 1;
+  text-align: center;
+  padding: 8px 0;
+  border-right: 1px solid #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Quita el borde derecho a la última opción del menú */
+.buscar-menu-opcion:last-child {
+  border-right: none;
+}
+
+/* Opción activa del menú */
+.buscar-menu-active {
+  background: #14518a;
+  font-weight: bold;
+}
+
+/* Barra de búsqueda principal */
+.buscar-barra {
+  display: flex;
+  align-items: center;
+  background: #6f9fc7a2;
+  border-radius: 20px;
+  padding: 10px 24px;
+  width: 90%;
+  margin: 40px auto 0 auto;
+  border: 2px solid #b0b0b0;
+}
+
+/* Etiqueta de la barra de búsqueda */
+.buscar-barra-label {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #152c77;
+  margin-right: 18px;
+}
+
+/* Input de la barra de búsqueda */
+.buscar-barra-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 2.1rem;
+  flex: 1;
+  color: #333;
+}
+
+/* Icono de la barra de búsqueda */
+.buscar-barra-icon {
+  margin-left: 8px;
+  font-size: 1.3rem;
+  color: #888;
+  cursor: pointer;
+}
+
+/* Contenedor del formulario de búsqueda */
+.buscar-form-container {
+  margin: 24px auto 0 auto;
+  background: transparent;
+  width: 95%; 
+  height: 95%;
+}
+
+/* Formulario principal */
+.buscar-form {
+  background: #fff;
+  border: 2px solid #2196f3;
+  border-radius: 30px;
+  box-shadow: 0 2px 8px #c8c7c7;
+  padding: 32px 32px 24px 32px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+  height: 95%;
+  position: relative;
+}
+
+/* Icono dentro del formulario */
+.buscar-form-icon {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.buscar-form-icon img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Título del formulario */
+.buscar-form-title {
+  color: #B39513;
+  margin: 0;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 3rem;
+  text-align: left;
+  margin-top: 30px;
+  margin-bottom: 40px;
+  font-family: system-ui, Avenir, Helvetica, Arial;
+}
+
+/* Grid para mostrar los datos del alumno */
+.buscar-grid {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin-bottom: 48px;
+}
+
+/* Inputs del formulario */
+.buscar-input {
+  font-size: 2.75rem;
+  padding: 10px 18px;
+  border: 1.5px solid #b0b0b0;
+  border-radius: 30px;
+  background: #fafbfc;
+  color: #666;
+  outline: none;
+  transition: border 0.2s;
+}
+
+/* Efecto al enfocar los inputs */
+.buscar-input:focus {
+  border: 2px solid #2196f3;
+  background: #fff;
+}
+
+/* Botón para buscar alumno */
+.buscar-btn {
+  background: #217a3c;
+  display: block;
+  margin: 60px auto 0 auto;
+  color: #fff;
+  border: none;
+  border-radius: 40px;
+  padding: 12px 0;
+  width: 30%;
+  font-size: 2.1rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* Efecto hover en el botón */
+.buscar-btn:hover {
+  background: #0a4b05;
+}
+
+/* Footer institucional */
+.buscar-footer {
+  background: #1761a0;
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 1rem;
+  margin-top: 30px;
+  width: 100vw;
+  position: relative;
+  left: 0;
+}
